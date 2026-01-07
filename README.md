@@ -14,7 +14,7 @@
 ### Install via Zed Extensions
 1. Open Zed
 2. `ctrl+shift+p`/`cmd+shift+p` and select **zed: extensions**
-3. Search **Darcula Dark Theme** and click Install
+3. Search **new darcula mortified** and click Install
 
 ### Install Manually
 1. Download [new_darcula_mortified.json](./themes/new_darcula_mortified.json)
