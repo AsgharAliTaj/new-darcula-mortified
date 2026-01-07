@@ -1,0 +1,7 @@
+id = "new-darcula-mortified"
+name = "New Darcula mortified Theme"
+description = "A theme based on new darcula, and vscode themes"
+version = "0.0.1"
+authors = ["Asghar Ali Taj"]
+repository = "https://github.com/asgharalitaj/new-darcula-mortified"
+schema_version = 1
